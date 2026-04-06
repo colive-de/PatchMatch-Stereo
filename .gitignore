@@ -21,7 +21,6 @@ __pycache__/
 # Temporary outputs
 runs/
 web_local/runs/
-*.png
 *.json
 *.exe
 *.dll
