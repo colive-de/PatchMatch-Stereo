@@ -1,0 +1,31 @@
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.filters
+*.log
+
+# Build
+x64/
+Debug/
+Release/
+build/
+out/
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporary outputs
+runs/
+web_local/runs/
+*.png
+*.json
+*.exe
+*.dll
+
+# OS
+Thumbs.db
+.DS_Store
